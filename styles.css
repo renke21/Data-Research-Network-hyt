@@ -580,6 +580,26 @@ ol {
   background: var(--warm-white);
 }
 
+.archive-card + .archive-card {
+  margin-top: clamp(3.5rem, 8vw, 7rem);
+}
+
+.archive-project-preview {
+  display: flex;
+  min-height: clamp(15rem, 30vw, 24rem);
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 2rem;
+  padding-block: 2rem 0.5rem;
+}
+
+.archive-preview-title {
+  font-size: clamp(1.9rem, 4.3vw, 3.8rem);
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: -0.055em;
+}
+
 .archive-image-link img {
   filter: grayscale(1) contrast(1.03);
   transition: transform 350ms cubic-bezier(0.2, 0.7, 0.2, 1);
